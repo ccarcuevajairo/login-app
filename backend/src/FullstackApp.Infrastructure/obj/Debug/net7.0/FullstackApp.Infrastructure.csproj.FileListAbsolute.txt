@@ -1,0 +1,5 @@
+D:\Workspace\jairosoft\glitchless\fullstack-app\backend\src\FullstackApp.Infrastructure\obj\Debug\net7.0\FullstackApp.Infrastructure.csproj.AssemblyReference.cache
+D:\Workspace\jairosoft\glitchless\fullstack-app\backend\src\FullstackApp.Infrastructure\obj\Debug\net7.0\FullstackApp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Workspace\jairosoft\glitchless\fullstack-app\backend\src\FullstackApp.Infrastructure\obj\Debug\net7.0\FullstackApp.Infrastructure.AssemblyInfoInputs.cache
+D:\Workspace\jairosoft\glitchless\fullstack-app\backend\src\FullstackApp.Infrastructure\obj\Debug\net7.0\FullstackApp.Infrastructure.AssemblyInfo.cs
+D:\Workspace\jairosoft\glitchless\fullstack-app\backend\src\FullstackApp.Infrastructure\obj\Debug\net7.0\FullstackApp.Infrastructure.csproj.CoreCompileInputs.cache

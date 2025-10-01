@@ -1,0 +1,12 @@
+D:\Workspace\jairosoft\glitchless\fullstack-app\backend\src\FullstackApp.Domain\bin\Debug\net7.0\FullstackApp.Domain.deps.json
+D:\Workspace\jairosoft\glitchless\fullstack-app\backend\src\FullstackApp.Domain\bin\Debug\net7.0\FullstackApp.Domain.dll
+D:\Workspace\jairosoft\glitchless\fullstack-app\backend\src\FullstackApp.Domain\bin\Debug\net7.0\FullstackApp.Domain.pdb
+D:\Workspace\jairosoft\glitchless\fullstack-app\backend\src\FullstackApp.Domain\obj\Debug\net7.0\FullstackApp.Domain.csproj.AssemblyReference.cache
+D:\Workspace\jairosoft\glitchless\fullstack-app\backend\src\FullstackApp.Domain\obj\Debug\net7.0\FullstackApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Workspace\jairosoft\glitchless\fullstack-app\backend\src\FullstackApp.Domain\obj\Debug\net7.0\FullstackApp.Domain.AssemblyInfoInputs.cache
+D:\Workspace\jairosoft\glitchless\fullstack-app\backend\src\FullstackApp.Domain\obj\Debug\net7.0\FullstackApp.Domain.AssemblyInfo.cs
+D:\Workspace\jairosoft\glitchless\fullstack-app\backend\src\FullstackApp.Domain\obj\Debug\net7.0\FullstackApp.Domain.csproj.CoreCompileInputs.cache
+D:\Workspace\jairosoft\glitchless\fullstack-app\backend\src\FullstackApp.Domain\obj\Debug\net7.0\FullstackApp.Domain.dll
+D:\Workspace\jairosoft\glitchless\fullstack-app\backend\src\FullstackApp.Domain\obj\Debug\net7.0\refint\FullstackApp.Domain.dll
+D:\Workspace\jairosoft\glitchless\fullstack-app\backend\src\FullstackApp.Domain\obj\Debug\net7.0\FullstackApp.Domain.pdb
+D:\Workspace\jairosoft\glitchless\fullstack-app\backend\src\FullstackApp.Domain\obj\Debug\net7.0\ref\FullstackApp.Domain.dll
